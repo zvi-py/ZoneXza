@@ -1,0 +1,6 @@
+{
+  "name": "ZoneXza",
+  "description": "Premium AI-powered music recommendation system employing vector-based collaborative filtering, item similarity engines, dynamic session adaptation, and a lyrics intelligence GPT chatbot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
