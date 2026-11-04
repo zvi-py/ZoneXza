@@ -125,8 +125,15 @@ export default function AuthOverlay({ onAuthSuccess }: AuthOverlayProps) {
         
         {/* Navigation Bar */}
         <nav className="flex justify-between items-center px-6 md:px-12 py-5 backdrop-blur-md bg-white/30 border-b border-[#c8aac3]/20 sticky top-0 z-50">
-          <div className="font-serif text-2xl font-light tracking-[0.15em] text-[#1a1218]">
-            Zone<span className="italic text-[#9b7eb8] font-normal">Xza</span>
+          <div className="flex items-center gap-3 font-serif text-2xl font-light tracking-[0.15em] text-[#1a1218]">
+            <div className="w-9 h-9 rounded-2xl bg-white/70 border border-[#d98a8a]/30 p-1 flex items-center justify-center shadow-[0_4px_16px_rgba(217,138,138,0.25)]">
+              <img 
+                src="/assets/aistudio/image_652fd0a0.png" 
+                alt="ZoneXza Logo" 
+                className="w-full h-full object-contain filter drop-shadow-[0_2px_4px_rgba(217,138,138,0.4)]"
+              />
+            </div>
+            <span>Zone<span className="italic text-[#9b7eb8] font-normal">Xza</span></span>
           </div>
           
           <div className="flex items-center">
