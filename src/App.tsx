@@ -303,11 +303,11 @@ export default function App() {
         <div className="space-y-8" id="sidebar-menu-wrapper">
           {/* LOGO */}
           <div className="flex items-center gap-3 border-b border-[#c8aac3]/20 pb-5" id="sidebar-logo">
-            <div className="w-11 h-11 rounded-2xl bg-white/60 border border-[#d98a8a]/30 p-1.5 flex items-center justify-center shadow-[0_4px_20px_rgba(217,138,138,0.25)] backdrop-blur-md">
+            <div className="w-11 h-11 flex items-center justify-center">
               <img 
                 src="/assets/aistudio/image_652fd0a0.png" 
                 alt="ZoneXza Logo" 
-                className="w-full h-full object-contain filter drop-shadow-[0_2px_4px_rgba(217,138,138,0.4)] hover:scale-110 transition-transform duration-300"
+                className="w-full h-full object-contain filter drop-shadow-[0_2px_10px_rgba(217,138,138,0.45)] hover:scale-110 transition-transform duration-300"
               />
             </div>
             <div>
@@ -437,11 +437,11 @@ export default function App() {
       {/* MOBILE HEADER FOR RESPONSIVE PHONES */}
       <header className="fixed top-0 left-0 right-0 h-16 bg-white/70 backdrop-blur-xl border-b border-[#c8aac3]/20 z-30 md:hidden flex items-center justify-between px-6 select-none">
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-xl bg-white/70 border border-[#d98a8a]/30 p-1 flex items-center justify-center shadow-sm">
+          <div className="w-8 h-8 flex items-center justify-center">
             <img 
               src="/assets/aistudio/image_652fd0a0.png" 
               alt="ZoneXza Logo" 
-              className="w-full h-full object-contain filter drop-shadow-[0_1px_3px_rgba(217,138,138,0.4)]"
+              className="w-full h-full object-contain filter drop-shadow-[0_1px_4px_rgba(217,138,138,0.4)]"
             />
           </div>
           <h1 className="text-base font-light tracking-wider text-[#1a1218] font-display">
