@@ -1,5 +1,5 @@
 /*!
- * ZoneXza — ScreenShield & Proprietary Provenance Guard
+ * ZoneXza — Theme-Matched ScreenShield & Proprietary Provenance Guard
  * Built & Engineered by Zaveriya
  * Copyright (c) 2026 Zaveriya. All Rights Reserved.
  */
@@ -27,8 +27,8 @@
   try {
     console.info(
       '%c ZoneXza %c Built by Zaveriya · ' + COPYRIGHT_TEXT + ' ',
-      'background:#000000;color:#FFFFFF;font-weight:700;padding:2px 8px;border-radius:3px 0 0 3px;',
-      'background:#F4F4F6;color:#111111;border:1px solid #000000;padding:2px 8px;border-radius:0 3px 3px 0;'
+      'background:#3B2638;color:#F5EDE8;font-weight:700;padding:2px 8px;border-radius:3px 0 0 3px;',
+      'background:#F4F4F6;color:#111111;border:1px solid #3B2638;padding:2px 8px;border-radius:0 3px 3px 0;'
     );
   } catch (e) {}
 
@@ -47,15 +47,15 @@
       'body { -webkit-user-select: none; -moz-user-select: none; user-select: none; }',
       'input, textarea, select, [contenteditable="true"] { -webkit-user-select: text !important; -moz-user-select: text !important; user-select: text !important; }',
       'img, video, svg { -webkit-user-drag: none; user-drag: none; }',
-      '@media print { html, body, #root { display: none !important; visibility: hidden !important; opacity: 0 !important; } }',
-      '#zavi-screen-curtain { position: fixed !important; inset: 0 !important; z-index: 2147483647 !important; background: rgba(14, 16, 22, 0.38) !important; backdrop-filter: blur(28px) saturate(150%) !important; -webkit-backdrop-filter: blur(28px) saturate(150%) !important; display: none; align-items: center !important; justify-content: center !important; padding: 24px !important; text-align: center !important; cursor: pointer !important; }',
+      '@media print { html, body, #root, #__next { display: none !important; visibility: hidden !important; opacity: 0 !important; } }',
+      '#zavi-screen-curtain { position: fixed !important; inset: 0 !important; z-index: 2147483647 !important; background: rgba(245, 237, 232, 0.70) !important; backdrop-filter: blur(24px) saturate(140%) !important; -webkit-backdrop-filter: blur(24px) saturate(140%) !important; display: none; align-items: center !important; justify-content: center !important; padding: 24px !important; text-align: center !important; cursor: pointer !important; }',
       '#zavi-screen-curtain.is-active { display: flex !important; }',
-      '#zavi-screen-curtain-card { max-width: 400px !important; width: 100% !important; border-radius: 20px !important; border: 1px solid rgba(255,255,255,0.24) !important; background: linear-gradient(155deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.05) 100%) !important; backdrop-filter: blur(36px) saturate(160%) !important; -webkit-backdrop-filter: blur(36px) saturate(160%) !important; padding: 32px 28px 28px !important; box-shadow: 0 32px 80px rgba(0,0,0,0.42), inset 0 1px 0 rgba(255,255,255,0.34) !important; font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important; }',
-      '#zavi-screen-curtain-badge { display: inline-flex !important; font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; font-size: 9.5px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; color: rgba(255,255,255,0.88) !important; border: 1px solid rgba(255,255,255,0.24) !important; background: rgba(255,255,255,0.09) !important; padding: 5px 12px !important; border-radius: 999px !important; margin-bottom: 18px !important; }',
-      '#zavi-screen-curtain-title { margin: 0 0 10px !important; font-size: 22px !important; font-weight: 700 !important; color: #FFFFFF !important; }',
-      '#zavi-screen-curtain-msg { margin: 0 0 18px !important; font-size: 13px !important; line-height: 1.55 !important; color: rgba(255,255,255,0.78) !important; }',
-      '#zavi-screen-curtain-copy { margin: 0 0 20px !important; padding-top: 14px !important; border-top: 1px solid rgba(255,255,255,0.14) !important; font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; font-size: 9.5px !important; letter-spacing: 0.1em !important; text-transform: uppercase !important; color: rgba(255,255,255,0.58) !important; }',
-      '#zavi-screen-curtain-btn { appearance: none !important; border: 1px solid rgba(255,255,255,0.32) !important; background: rgba(255,255,255,0.92) !important; color: #0B0D12 !important; font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; font-size: 10.5px !important; font-weight: 700 !important; letter-spacing: 0.12em !important; text-transform: uppercase !important; padding: 11px 22px !important; border-radius: 999px !important; cursor: pointer !important; }'
+      '#zavi-screen-curtain-card { max-width: 400px !important; width: 100% !important; border-radius: 18px !important; border: 1px solid rgba(255, 255, 255, 0.72) !important; background: rgba(255, 255, 255, 0.68) !important; backdrop-filter: blur(28px) saturate(145%) !important; -webkit-backdrop-filter: blur(28px) saturate(145%) !important; padding: 28px 24px 24px !important; box-shadow: 0 24px 60px rgba(59, 38, 56, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important; font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif !important; }',
+      '#zavi-screen-curtain-badge { display: inline-flex !important; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace !important; font-size: 9.5px !important; letter-spacing: 0.14em !important; text-transform: uppercase !important; color: #9B7EB8 !important; border: 1px solid rgba(155, 126, 184, 0.30) !important; background: rgba(155, 126, 184, 0.12) !important; padding: 4px 11px !important; border-radius: 999px !important; margin-bottom: 16px !important; }',
+      '#zavi-screen-curtain-title { margin: 0 0 8px !important; font-family: "Cormorant Garamond", Georgia, serif !important; font-size: 23px !important; font-weight: 600 !important; color: #3B2638 !important; letter-spacing: -0.015em !important; }',
+      '#zavi-screen-curtain-msg { margin: 0 0 16px !important; font-size: 13.5px !important; line-height: 1.55 !important; color: rgba(59, 38, 56, 0.68) !important; }',
+      '#zavi-screen-curtain-copy { margin: 0 0 18px !important; padding-top: 12px !important; border-top: 1px solid rgba(255, 255, 255, 0.72) !important; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace !important; font-size: 9.5px !important; letter-spacing: 0.08em !important; text-transform: uppercase !important; color: rgba(59, 38, 56, 0.48) !important; }',
+      '#zavi-screen-curtain-btn { appearance: none !important; border: none !important; background: #3B2638 !important; color: #F5EDE8 !important; font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace !important; font-size: 10.5px !important; font-weight: 700 !important; letter-spacing: 0.12em !important; text-transform: uppercase !important; padding: 11px 22px !important; border-radius: 999px !important; cursor: pointer !important; }'
     ].join('\n');
     (document.head || document.documentElement).appendChild(style);
   }
